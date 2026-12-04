@@ -227,3 +227,6 @@ El sistema modela una estructura de datos relacional para la administración int
 
 
 * El docente queda asociado formalmente a las inscripciones correspondientes a las comisiones bajo su tutoría o cátedra.
+
+
+<img width="960" height="1280" alt="5" src="https://github.com/user-attachments/assets/6d3a68b1-f4be-466b-b884-1e5372d3658a" />
